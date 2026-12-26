@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#111111">
-    <meta name="description" content="INFLATE Sports motorcycle racing suits, leather jackets and pants.">
+    <meta name="description" content="Explore INFLATE Sports racing suits, motorcycle jackets, casual jackets and bags.">
     <title>INFLATE Sports — Built around the ride</title>
     <link rel="stylesheet" href="styles.css">
     <script src="app.js" defer></script>
@@ -12,7 +12,7 @@
   <body>
     <div class="topline">RIDE FOCUSED. <span>BUILT TO MOVE.</span></div>
     <header class="site-header">
-      <a class="brand" href="index.html" aria-label="INFLATE Sports home"><span class="brand-symbol">I<span>+</span></span><span class="brand-name">INFLATE<small>SPORTS</small></span></a>
+      <a class="brand" href="index.html" aria-label="INFLATE Sports home"><img class="brand-logo" src="images/logo.png" alt="INFLATE Sports"></a>
       <nav class="main-nav" id="main-navigation" aria-label="Main navigation">
         <a href="index.html" aria-current="page">Home</a><a href="index.html#collection">Shop</a><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a>
       </nav>
@@ -35,11 +35,11 @@
           </figure>
           <div class="hero-photo-stack">
             <figure class="hero-photo">
-              <img src="images/inflate-jacket-back.jpg" alt="Back view of the black and red INFLATE Sports leather motorcycle jacket" decoding="async">
+              <img src="images/inflate-jacket-back.jpg" alt="Back view of the black and red INFLATE Sports leather motorcycle jacket" loading="lazy" decoding="async">
               <figcaption class="hero-photo-caption"><span>02</span> REAR VIEW</figcaption>
             </figure>
             <figure class="hero-photo">
-              <img src="images/inflate-jacket-profile.jpg" alt="Profile detail of the INFLATE Sports leather motorcycle jacket and red sleeve panels" decoding="async">
+              <img src="images/inflate-jacket-profile.jpg" alt="Profile detail of the INFLATE Sports leather motorcycle jacket and red sleeve panels" loading="lazy" decoding="async">
               <figcaption class="hero-photo-caption"><span>03</span> PROFILE</figcaption>
             </figure>
           </div>
@@ -53,20 +53,22 @@
       <section class="collection-section" id="collection">
         <div class="section-top">
           <div><div class="eyebrow eyebrow-dark"><span class="red-dot"></span> THE INFLATE COLLECTION</div><h2>Apparel for<br><span>the committed.</span></h2></div>
-          <p>Race-inspired silhouettes across suits, jackets and leather pants. Product imagery and fit options are collection previews until confirmed by the owner.</p>
+          <p>Explore racing suits, riding jackets, casual jackets and bags. Product photos are supplied; prices, sizes, stock and specifications still need confirmation.</p>
         </div>
-        <div class="preview-notice" id="preview-notice">COLLECTION PREVIEW <span>— Sample product concepts and size ranges. Prices, actual inventory and availability must be confirmed before sales are enabled.</span></div>
+        <div class="preview-notice" id="preview-notice">CATALOGUE PREVIEW <span>— Product photos are included. Prices, actual size ranges, stock, specifications, shipping and availability must be confirmed before sales are enabled.</span></div>
         <div class="category-grid" aria-label="Shop apparel categories">
-          <a class="category-tile" href="#collection" data-category-jump="Racing suits"><img src="images/apex-suit.svg" alt=""><span>01 / RACE SUITS</span><strong>Racing suits <b>↗</b></strong></a>
-          <a class="category-tile" href="#collection" data-category-jump="Motorcycle jackets"><img src="images/apex-jacket.svg" alt=""><span>02 / LEATHER</span><strong>Motorcycle jackets <b>↗</b></strong></a>
-          <a class="category-tile" href="#collection" data-category-jump="Leather pants"><img src="images/grid-pants.svg" alt=""><span>03 / RIDE KIT</span><strong>Leather pants <b>↗</b></strong></a>
-          <a class="category-tile category-custom" href="contact.html?topic=custom"><span>04 / MADE FOR YOUR LINE</span><strong>Custom racing apparel <b>↗</b></strong><small>Start a custom enquiry</small></a>
+          <a class="category-tile" href="#collection" data-category-jump="Racing suits"><img src="images/products/racing-suit-1/01-thumb.jpg" alt=""><span>01 / RACE SUITS</span><strong>Racing suits <b>↗</b></strong></a>
+          <a class="category-tile" href="#collection" data-category-jump="Motorcycle jackets"><img src="images/products/jacket-1/01-thumb.jpg" alt=""><span>02 / ON THE BIKE</span><strong>Motorcycle jackets <b>↗</b></strong></a>
+          <a class="category-tile" href="#collection" data-category-jump="Casual jackets"><img src="images/products/jacket-4/02-thumb.jpg" alt=""><span>03 / OFF THE BIKE</span><strong>Casual jackets <b>↗</b></strong></a>
+          <a class="category-tile" href="#collection" data-category-jump="Bags"><img src="images/products/bag-1/01-thumb.jpg" alt=""><span>04 / ACCESSORIES</span><strong>Bags <b>↗</b></strong></a>
         </div>
+        <a class="text-link collection-custom-link" href="contact.html?topic=custom">Ask about custom racing apparel <span>↗</span></a>
         <div class="filter-row" role="group" aria-label="Filter products by category">
-          <button class="filter-button is-active" data-filter="all">All apparel <span id="product-total">06</span></button>
+          <button class="filter-button is-active" data-filter="all">All products <span id="product-total">32</span></button>
           <button class="filter-button" data-filter="Racing suits">Racing suits</button>
-          <button class="filter-button" data-filter="Motorcycle jackets">Leather jackets</button>
-          <button class="filter-button" data-filter="Leather pants">Leather pants</button>
+          <button class="filter-button" data-filter="Motorcycle jackets">Motorcycle jackets</button>
+          <button class="filter-button" data-filter="Casual jackets">Casual jackets</button>
+          <button class="filter-button" data-filter="Bags">Bags</button>
         </div>
         <div class="product-grid" id="product-grid" aria-live="polite"><div class="loading-card">Loading the collection<span>…</span></div></div>
       </section>
@@ -77,7 +79,7 @@
       </section>
       <section class="cta-band"><div class="cta-lines"></div><div><div class="eyebrow"><span class="red-dot"></span> THE NEXT MOVE IS YOURS</div><h2>Find your<br><span>race line.</span></h2><a class="button button-white" href="#collection">Shop the apparel <span>↗</span></a></div><div class="cta-side">INFLATE<br>SPORTS <span>— 01</span></div></section>
     </main>
-    <footer class="site-footer"><a class="brand brand-footer" href="index.html"><span class="brand-symbol">I<span>+</span></span><span class="brand-name">INFLATE<small>SPORTS</small></span></a><nav aria-label="Footer navigation"><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a></nav><div class="social-links" id="social-links" aria-label="Social media"></div><span class="footer-copy">© <span data-year></span> INFLATE SPORTS</span></footer>
+    <footer class="site-footer"><a class="brand brand-footer" href="index.html"><img class="brand-logo" src="images/logo.png" alt="INFLATE Sports"></a><nav aria-label="Footer navigation"><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="faq.html">FAQ</a></nav><div class="social-links" id="social-links" aria-label="Social media"></div><span class="footer-copy">© <span data-year></span> INFLATE SPORTS</span></footer>
     <div id="cart-root"></div>
     <div id="enquiry-root"></div>
   </body>

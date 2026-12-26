@@ -1,74 +1,2424 @@
 [
-  {
-    "id": "apex-one-piece-suit",
-    "name": "Apex One-Piece Racing Suit",
-    "category": "Racing suits",
-    "description": "A race-focused one-piece silhouette. Replace this sample copy with verified construction, protection and care details.",
-    "priceCents": null,
-    "currency": "EUR",
-    "image": "images/apex-suit.svg",
-    "tag": "RACE SUIT",
-    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
-    "isSampleData": true
-  },
-  {
-    "id": "grid-two-piece-suit",
-    "name": "Grid Two-Piece Suit",
-    "category": "Racing suits",
-    "description": "A two-piece track-inspired set. Confirm materials, compatibility and fit before publishing.",
-    "priceCents": null,
-    "currency": "EUR",
-    "image": "images/grid-suit.svg",
-    "tag": "RACE SUIT",
-    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
-    "isSampleData": true
-  },
-  {
-    "id": "apex-leather-jacket",
-    "name": "Apex Leather Jacket",
-    "category": "Motorcycle jackets",
-    "description": "A streamlined racing jacket concept. Add only confirmed materials, features and protection information.",
-    "priceCents": null,
-    "currency": "EUR",
-    "image": "images/apex-jacket.svg",
-    "tag": "LEATHER JACKET",
-    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
-    "isSampleData": true
-  },
-  {
-    "id": "vent-leather-jacket",
-    "name": "Vent Leather Jacket",
-    "category": "Motorcycle jackets",
-    "description": "A perforated-jacket concept for the collection. Confirm venting, lining and protection details.",
-    "priceCents": null,
-    "currency": "EUR",
-    "image": "images/vent-jacket.svg",
-    "tag": "LEATHER JACKET",
-    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
-    "isSampleData": true
-  },
-  {
-    "id": "grid-leather-pants",
-    "name": "Grid Leather Pants",
-    "category": "Leather pants",
-    "description": "A matching track-pants concept. Confirm sizing, jacket connection and material information.",
-    "priceCents": null,
-    "currency": "EUR",
-    "image": "images/grid-pants.svg",
-    "tag": "LEATHER PANTS",
-    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
-    "isSampleData": true
-  },
-  {
-    "id": "apex-leather-pants",
-    "name": "Apex Leather Pants",
-    "category": "Leather pants",
-    "description": "A tapered racing-pants concept. Add verified protection, care and sizing information before sale.",
-    "priceCents": null,
-    "currency": "EUR",
-    "image": "images/apex-pants.svg",
-    "tag": "LEATHER PANTS",
-    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
-    "isSampleData": true
-  }
+    {
+        "id":  "racing-suit-1",
+        "name":  "Racing Suit 1",
+        "category":  "Racing suits",
+        "description":  "Racing suit photo set. Confirm construction, protection, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/racing-suit-1/01-thumb.jpg",
+        "imageWidth":  294,
+        "imageLarge":  "images/products/racing-suit-1/01-full.jpg",
+        "imageLargeWidth":  294,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/racing-suit-1/01-thumb.jpg",
+                            "thumbnailWidth":  294,
+                            "full":  "images/products/racing-suit-1/01-full.jpg",
+                            "fullWidth":  294
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-1/02-thumb.jpg",
+                            "thumbnailWidth":  304,
+                            "full":  "images/products/racing-suit-1/02-full.jpg",
+                            "fullWidth":  304
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-1/03-thumb.jpg",
+                            "thumbnailWidth":  278,
+                            "full":  "images/products/racing-suit-1/03-full.jpg",
+                            "fullWidth":  278
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-1/04-thumb.jpg",
+                            "thumbnailWidth":  313,
+                            "full":  "images/products/racing-suit-1/04-full.jpg",
+                            "fullWidth":  313
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-1/05-thumb.jpg",
+                            "thumbnailWidth":  303,
+                            "full":  "images/products/racing-suit-1/05-full.jpg",
+                            "fullWidth":  303
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-1/06-thumb.jpg",
+                            "thumbnailWidth":  344,
+                            "full":  "images/products/racing-suit-1/06-full.jpg",
+                            "fullWidth":  594
+                        }
+                    ],
+        "tag":  "RACING SUIT",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "SUIT 1"
+    },
+    {
+        "id":  "racing-suit-2",
+        "name":  "Racing Suit 2",
+        "category":  "Racing suits",
+        "description":  "Racing suit photo set. Confirm construction, protection, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/racing-suit-2/04-thumb.jpg",
+        "imageWidth":  480,
+        "imageLarge":  "images/products/racing-suit-2/04-full.jpg",
+        "imageLargeWidth":  1086,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/racing-suit-2/04-thumb.jpg",
+                            "thumbnailWidth":  480,
+                            "full":  "images/products/racing-suit-2/04-full.jpg",
+                            "fullWidth":  1086
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-2/02-thumb.jpg",
+                            "thumbnailWidth":  480,
+                            "full":  "images/products/racing-suit-2/02-full.jpg",
+                            "fullWidth":  1086
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-2/03-thumb.jpg",
+                            "thumbnailWidth":  478,
+                            "full":  "images/products/racing-suit-2/03-full.jpg",
+                            "fullWidth":  1195
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-2/01-thumb.jpg",
+                            "thumbnailWidth":  478,
+                            "full":  "images/products/racing-suit-2/01-full.jpg",
+                            "fullWidth":  1195
+                        }
+                    ],
+        "tag":  "RACING SUIT",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Suit 2"
+    },
+    {
+        "id":  "racing-suit-3",
+        "name":  "Racing Suit 3",
+        "category":  "Racing suits",
+        "description":  "Racing suit photo set. Confirm construction, protection, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/racing-suit-3/01-thumb.jpg",
+        "imageWidth":  427,
+        "imageLarge":  "images/products/racing-suit-3/01-full.jpg",
+        "imageLargeWidth":  1024,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/racing-suit-3/01-thumb.jpg",
+                            "thumbnailWidth":  427,
+                            "full":  "images/products/racing-suit-3/01-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-3/02-thumb.jpg",
+                            "thumbnailWidth":  427,
+                            "full":  "images/products/racing-suit-3/02-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-3/03-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/racing-suit-3/03-full.jpg",
+                            "fullWidth":  900
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-3/04-thumb.jpg",
+                            "thumbnailWidth":  610,
+                            "full":  "images/products/racing-suit-3/04-full.jpg",
+                            "fullWidth":  1224
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-3/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/racing-suit-3/05-full.jpg",
+                            "fullWidth":  1312
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-3/06-thumb.jpg",
+                            "thumbnailWidth":  533,
+                            "full":  "images/products/racing-suit-3/06-full.jpg",
+                            "fullWidth":  1145
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-3/07-thumb.jpg",
+                            "thumbnailWidth":  427,
+                            "full":  "images/products/racing-suit-3/07-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/racing-suit-3/08-thumb.jpg",
+                            "thumbnailWidth":  427,
+                            "full":  "images/products/racing-suit-3/08-full.jpg",
+                            "fullWidth":  1024
+                        }
+                    ],
+        "tag":  "RACING SUIT",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Suit 3"
+    },
+    {
+        "id":  "jacket-1",
+        "name":  "Motorcycle Jacket 1",
+        "category":  "Motorcycle jackets",
+        "description":  "Motorcycle-riding jacket photo set. Confirm materials, protection, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-1/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/jacket-1/01-full.jpg",
+        "imageLargeWidth":  1254,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-1/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-1/01-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-1/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-1/02-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-1/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-1/03-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-1/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-1/04-full.jpg",
+                            "fullWidth":  1600
+                        }
+                    ],
+        "tag":  "MOTORCYCLE JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Jacket 1"
+    },
+    {
+        "id":  "jacket-2",
+        "name":  "Motorcycle Jacket 2",
+        "category":  "Motorcycle jackets",
+        "description":  "Motorcycle-riding jacket photo set. Confirm materials, protection, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-2/01-thumb.jpg",
+        "imageWidth":  482,
+        "imageLarge":  "images/products/jacket-2/01-full.jpg",
+        "imageLargeWidth":  1206,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-2/01-thumb.jpg",
+                            "thumbnailWidth":  482,
+                            "full":  "images/products/jacket-2/01-full.jpg",
+                            "fullWidth":  1206
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-2/02-thumb.jpg",
+                            "thumbnailWidth":  515,
+                            "full":  "images/products/jacket-2/02-full.jpg",
+                            "fullWidth":  1289
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-2/03-thumb.jpg",
+                            "thumbnailWidth":  483,
+                            "full":  "images/products/jacket-2/03-full.jpg",
+                            "fullWidth":  896
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-2/04-thumb.jpg",
+                            "thumbnailWidth":  483,
+                            "full":  "images/products/jacket-2/04-full.jpg",
+                            "fullWidth":  896
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-2/05-thumb.jpg",
+                            "thumbnailWidth":  483,
+                            "full":  "images/products/jacket-2/05-full.jpg",
+                            "fullWidth":  896
+                        }
+                    ],
+        "tag":  "MOTORCYCLE JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "jacket 2"
+    },
+    {
+        "id":  "jacket-3",
+        "name":  "Motorcycle Jacket 3",
+        "category":  "Motorcycle jackets",
+        "description":  "Motorcycle-riding jacket photo set. Confirm materials, protection, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-3/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/jacket-3/01-full.jpg",
+        "imageLargeWidth":  1254,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-3/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-3/01-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-3/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-3/02-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-3/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-3/03-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-3/04-thumb.jpg",
+                            "thumbnailWidth":  427,
+                            "full":  "images/products/jacket-3/04-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-3/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-3/05-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-3/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-3/06-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-3/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-3/07-full.jpg",
+                            "fullWidth":  1254
+                        }
+                    ],
+        "tag":  "MOTORCYCLE JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Jacket 3"
+    },
+    {
+        "id":  "jacket-4",
+        "name":  "Casual Jacket 4",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-4/02-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/jacket-4/02-full.jpg",
+        "imageLargeWidth":  1254,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-4/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-4/02-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-4/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-4/01-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-4/03-thumb.jpg",
+                            "thumbnailWidth":  585,
+                            "full":  "images/products/jacket-4/03-full.jpg",
+                            "fullWidth":  1199
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-4/04-thumb.jpg",
+                            "thumbnailWidth":  480,
+                            "full":  "images/products/jacket-4/04-full.jpg",
+                            "fullWidth":  1086
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-4/05-thumb.jpg",
+                            "thumbnailWidth":  585,
+                            "full":  "images/products/jacket-4/05-full.jpg",
+                            "fullWidth":  1199
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-4/06-thumb.jpg",
+                            "thumbnailWidth":  480,
+                            "full":  "images/products/jacket-4/06-full.jpg",
+                            "fullWidth":  1086
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "jacket 4"
+    },
+    {
+        "id":  "jacket-5",
+        "name":  "Casual Jacket 5",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-5/01-thumb.jpg",
+        "imageWidth":  480,
+        "imageLarge":  "images/products/jacket-5/01-full.jpg",
+        "imageLargeWidth":  768,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-5/01-thumb.jpg",
+                            "thumbnailWidth":  480,
+                            "full":  "images/products/jacket-5/01-full.jpg",
+                            "fullWidth":  768
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-5/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-5/02-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-5/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-5/03-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-5/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-5/04-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-5/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-5/05-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-5/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-5/06-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-5/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-5/07-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-5/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-5/08-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-5/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-5/09-full.jpg",
+                            "fullWidth":  1600
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "jacket 5"
+    },
+    {
+        "id":  "jacket-6",
+        "name":  "Casual Jacket 6",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-6/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/jacket-6/01-full.jpg",
+        "imageLargeWidth":  1024,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-6/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-6/01-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-6/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-6/02-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-6/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-6/03-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-6/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-6/04-full.jpg",
+                            "fullWidth":  1024
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Jacket 6"
+    },
+    {
+        "id":  "jacket-7",
+        "name":  "Casual Jacket 7",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-7/01-thumb.jpg",
+        "imageWidth":  426,
+        "imageLarge":  "images/products/jacket-7/01-full.jpg",
+        "imageLargeWidth":  682,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-7/01-thumb.jpg",
+                            "thumbnailWidth":  426,
+                            "full":  "images/products/jacket-7/01-full.jpg",
+                            "fullWidth":  682
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-7/02-thumb.jpg",
+                            "thumbnailWidth":  426,
+                            "full":  "images/products/jacket-7/02-full.jpg",
+                            "fullWidth":  682
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-7/03-thumb.jpg",
+                            "thumbnailWidth":  426,
+                            "full":  "images/products/jacket-7/03-full.jpg",
+                            "fullWidth":  682
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-7/04-thumb.jpg",
+                            "thumbnailWidth":  426,
+                            "full":  "images/products/jacket-7/04-full.jpg",
+                            "fullWidth":  682
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-7/05-thumb.jpg",
+                            "thumbnailWidth":  426,
+                            "full":  "images/products/jacket-7/05-full.jpg",
+                            "fullWidth":  682
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-7/06-thumb.jpg",
+                            "thumbnailWidth":  426,
+                            "full":  "images/products/jacket-7/06-full.jpg",
+                            "fullWidth":  682
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-7/07-thumb.jpg",
+                            "thumbnailWidth":  426,
+                            "full":  "images/products/jacket-7/07-full.jpg",
+                            "fullWidth":  682
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-7/08-thumb.jpg",
+                            "thumbnailWidth":  426,
+                            "full":  "images/products/jacket-7/08-full.jpg",
+                            "fullWidth":  682
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Jacket 7"
+    },
+    {
+        "id":  "jacket-8",
+        "name":  "Casual Jacket 8",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-8/01-thumb.jpg",
+        "imageWidth":  608,
+        "imageLarge":  "images/products/jacket-8/01-full.jpg",
+        "imageLargeWidth":  973,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-8/01-thumb.jpg",
+                            "thumbnailWidth":  608,
+                            "full":  "images/products/jacket-8/01-full.jpg",
+                            "fullWidth":  973
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-8/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-8/02-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-8/03-thumb.jpg",
+                            "thumbnailWidth":  608,
+                            "full":  "images/products/jacket-8/03-full.jpg",
+                            "fullWidth":  973
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-8/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-8/04-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-8/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-8/05-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-8/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-8/06-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-8/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-8/07-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-8/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-8/08-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-8/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-8/09-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-8/10-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-8/10-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-8/11-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-8/11-full.jpg",
+                            "fullWidth":  1600
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "jacket 8"
+    },
+    {
+        "id":  "jacket-9",
+        "name":  "Casual Jacket 9",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-9/01-thumb.jpg",
+        "imageWidth":  360,
+        "imageLarge":  "images/products/jacket-9/01-full.jpg",
+        "imageLargeWidth":  900,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-9/01-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/jacket-9/01-full.jpg",
+                            "fullWidth":  900
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-9/02-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/jacket-9/02-full.jpg",
+                            "fullWidth":  900
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-9/03-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/jacket-9/03-full.jpg",
+                            "fullWidth":  900
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-9/04-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/jacket-9/04-full.jpg",
+                            "fullWidth":  900
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-9/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-9/05-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-9/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-9/06-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-9/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-9/07-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-9/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-9/08-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-9/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-9/09-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-9/10-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-9/10-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-9/11-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-9/11-full.jpg",
+                            "fullWidth":  1600
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Jacket 9"
+    },
+    {
+        "id":  "jacket-10",
+        "name":  "Casual Jacket 10",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-10/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/jacket-10/01-full.jpg",
+        "imageLargeWidth":  1600,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-10/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-10/01-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-10/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-10/02-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-10/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-10/03-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-10/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-10/04-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-10/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-10/05-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-10/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-10/06-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-10/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-10/07-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-10/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-10/08-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-10/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-10/09-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-10/10-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-10/10-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-10/11-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-10/11-full.jpg",
+                            "fullWidth":  1600
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Jacket 10"
+    },
+    {
+        "id":  "jacket-11",
+        "name":  "Casual Jacket 11",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-11/01-thumb.jpg",
+        "imageWidth":  360,
+        "imageLarge":  "images/products/jacket-11/01-full.jpg",
+        "imageLargeWidth":  900,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-11/01-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/jacket-11/01-full.jpg",
+                            "fullWidth":  900
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-11/02-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/jacket-11/02-full.jpg",
+                            "fullWidth":  900
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-11/03-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/jacket-11/03-full.jpg",
+                            "fullWidth":  900
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-11/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-11/04-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-11/05-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/jacket-11/05-full.jpg",
+                            "fullWidth":  900
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-11/06-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/jacket-11/06-full.jpg",
+                            "fullWidth":  900
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-11/07-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/jacket-11/07-full.jpg",
+                            "fullWidth":  900
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-11/08-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/jacket-11/08-full.jpg",
+                            "fullWidth":  900
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-11/09-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/jacket-11/09-full.jpg",
+                            "fullWidth":  900
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-11/10-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/jacket-11/10-full.jpg",
+                            "fullWidth":  900
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-11/11-thumb.jpg",
+                            "thumbnailWidth":  360,
+                            "full":  "images/products/jacket-11/11-full.jpg",
+                            "fullWidth":  900
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Jacket 11"
+    },
+    {
+        "id":  "jacket-12",
+        "name":  "Casual Jacket 12",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-12/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/jacket-12/01-full.jpg",
+        "imageLargeWidth":  1600,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-12/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-12/01-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-12/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-12/02-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-12/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-12/03-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-12/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-12/04-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-12/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-12/05-full.jpg",
+                            "fullWidth":  1600
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Jacket 12"
+    },
+    {
+        "id":  "jacket-13",
+        "name":  "Casual Jacket 13",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-13/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/jacket-13/01-full.jpg",
+        "imageLargeWidth":  1024,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-13/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-13/01-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-13/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-13/02-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-13/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-13/03-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-13/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-13/04-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-13/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-13/05-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-13/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-13/06-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-13/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-13/07-full.jpg",
+                            "fullWidth":  1600
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "jacket 13"
+    },
+    {
+        "id":  "jacket-14",
+        "name":  "Casual Jacket 14",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-14/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/jacket-14/01-full.jpg",
+        "imageLargeWidth":  1600,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-14/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-14/01-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-14/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-14/02-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-14/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-14/03-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-14/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-14/04-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-14/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-14/05-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-14/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-14/06-full.jpg",
+                            "fullWidth":  1600
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Jacket 14"
+    },
+    {
+        "id":  "jacket-15",
+        "name":  "Casual Jacket 15",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-15/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/jacket-15/01-full.jpg",
+        "imageLargeWidth":  1600,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-15/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-15/01-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-15/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-15/02-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-15/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-15/03-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-15/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-15/04-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-15/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-15/05-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-15/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-15/06-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-15/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-15/07-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-15/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-15/08-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-15/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-15/09-full.jpg",
+                            "fullWidth":  1600
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Jacket 15"
+    },
+    {
+        "id":  "jacket-16",
+        "name":  "Casual Jacket 16",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-16/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/jacket-16/01-full.jpg",
+        "imageLargeWidth":  1600,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-16/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-16/01-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-16/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-16/02-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-16/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-16/03-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-16/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-16/04-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-16/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-16/05-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-16/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-16/06-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-16/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-16/07-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-16/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-16/08-full.jpg",
+                            "fullWidth":  1600
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Jacket 16"
+    },
+    {
+        "id":  "jacket-17",
+        "name":  "Casual Jacket 17",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-17/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/jacket-17/01-full.jpg",
+        "imageLargeWidth":  1600,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-17/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/01-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/02-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/03-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/04-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/05-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/06-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/07-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/08-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/09-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/10-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/10-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/11-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/11-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/12-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/12-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/13-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/13-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/14-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/14-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/15-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/15-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/16-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/16-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/17-thumb.jpg",
+                            "thumbnailWidth":  427,
+                            "full":  "images/products/jacket-17/17-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/18-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/18-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/19-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/19-full.jpg",
+                            "fullWidth":  1254
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-17/20-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-17/20-full.jpg",
+                            "fullWidth":  1254
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Jacket 17"
+    },
+    {
+        "id":  "jacket-18",
+        "name":  "Casual Jacket 18",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-18/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/jacket-18/01-full.jpg",
+        "imageLargeWidth":  1600,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-18/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-18/01-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-18/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-18/02-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-18/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-18/03-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-18/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-18/04-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-18/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-18/05-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-18/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-18/06-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-18/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-18/07-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-18/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-18/08-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-18/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-18/09-full.jpg",
+                            "fullWidth":  1536
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-18/10-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-18/10-full.jpg",
+                            "fullWidth":  1536
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "jacket 18"
+    },
+    {
+        "id":  "jacket-19",
+        "name":  "Casual Jacket 19",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-19/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/jacket-19/01-full.jpg",
+        "imageLargeWidth":  1600,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-19/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-19/01-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-19/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-19/02-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-19/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-19/03-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-19/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-19/04-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-19/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-19/05-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-19/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-19/06-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-19/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-19/07-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-19/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-19/08-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-19/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-19/09-full.jpg",
+                            "fullWidth":  1600
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-19/10-thumb.jpg",
+                            "thumbnailWidth":  533,
+                            "full":  "images/products/jacket-19/10-full.jpg",
+                            "fullWidth":  1145
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Jacket 19"
+    },
+    {
+        "id":  "jacket-20",
+        "name":  "Motorcycle Jacket 20",
+        "category":  "Motorcycle jackets",
+        "description":  "Motorcycle-riding jacket photo set. Confirm materials, protection, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-20/01-thumb.jpg",
+        "imageWidth":  516,
+        "imageLarge":  "images/products/jacket-20/01-full.jpg",
+        "imageLargeWidth":  825,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-20/01-thumb.jpg",
+                            "thumbnailWidth":  516,
+                            "full":  "images/products/jacket-20/01-full.jpg",
+                            "fullWidth":  825
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-20/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-20/02-full.jpg",
+                            "fullWidth":  1330
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-20/03-thumb.jpg",
+                            "thumbnailWidth":  533,
+                            "full":  "images/products/jacket-20/03-full.jpg",
+                            "fullWidth":  853
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-20/04-thumb.jpg",
+                            "thumbnailWidth":  533,
+                            "full":  "images/products/jacket-20/04-full.jpg",
+                            "fullWidth":  853
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-20/05-thumb.jpg",
+                            "thumbnailWidth":  533,
+                            "full":  "images/products/jacket-20/05-full.jpg",
+                            "fullWidth":  853
+                        }
+                    ],
+        "tag":  "MOTORCYCLE JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "jacket 20"
+    },
+    {
+        "id":  "jacket-21",
+        "name":  "Casual Jacket 21",
+        "category":  "Casual jackets",
+        "description":  "Casual/non-riding jacket photo set. Confirm materials, fit, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/jacket-21/01-thumb.jpg",
+        "imageWidth":  514,
+        "imageLarge":  "images/products/jacket-21/01-full.jpg",
+        "imageLargeWidth":  1124,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/jacket-21/01-thumb.jpg",
+                            "thumbnailWidth":  514,
+                            "full":  "images/products/jacket-21/01-full.jpg",
+                            "fullWidth":  1124
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-21/02-thumb.jpg",
+                            "thumbnailWidth":  514,
+                            "full":  "images/products/jacket-21/02-full.jpg",
+                            "fullWidth":  1124
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-21/03-thumb.jpg",
+                            "thumbnailWidth":  514,
+                            "full":  "images/products/jacket-21/03-full.jpg",
+                            "fullWidth":  823
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-21/04-thumb.jpg",
+                            "thumbnailWidth":  516,
+                            "full":  "images/products/jacket-21/04-full.jpg",
+                            "fullWidth":  825
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-21/05-thumb.jpg",
+                            "thumbnailWidth":  516,
+                            "full":  "images/products/jacket-21/05-full.jpg",
+                            "fullWidth":  825
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-21/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-21/06-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/jacket-21/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/jacket-21/07-full.jpg",
+                            "fullWidth":  1024
+                        }
+                    ],
+        "tag":  "CASUAL JACKET",
+        "sizes":  [
+                      "XS",
+                      "S",
+                      "M",
+                      "L",
+                      "XL",
+                      "XXL"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "jacket 21"
+    },
+    {
+        "id":  "bag-1",
+        "name":  "Bag 1",
+        "category":  "Bags",
+        "description":  "Bag product photo set. Confirm dimensions, materials, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/bag-1/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/bag-1/01-full.jpg",
+        "imageLargeWidth":  1024,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/bag-1/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/01-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/02-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/03-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/04-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/05-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/06-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/07-thumb.jpg",
+                            "thumbnailWidth":  480,
+                            "full":  "images/products/bag-1/07-full.jpg",
+                            "fullWidth":  768
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/08-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/09-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/10-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/10-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/11-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/11-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/12-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/12-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/13-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/13-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/14-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/14-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/15-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/15-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/16-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/16-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/17-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/17-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/18-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/18-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-1/19-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-1/19-full.jpg",
+                            "fullWidth":  1024
+                        }
+                    ],
+        "tag":  "BAG",
+        "sizes":  [
+                      "One size"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "Bag"
+    },
+    {
+        "id":  "bag-2",
+        "name":  "Bag 2",
+        "category":  "Bags",
+        "description":  "Bag product photo set. Confirm dimensions, materials, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/bag-2/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/bag-2/01-full.jpg",
+        "imageLargeWidth":  1024,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/bag-2/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-2/01-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-2/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-2/02-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-2/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-2/03-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-2/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-2/04-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-2/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-2/05-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-2/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-2/06-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-2/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-2/07-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-2/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-2/08-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-2/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-2/09-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-2/10-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-2/10-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-2/11-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-2/11-full.jpg",
+                            "fullWidth":  1024
+                        }
+                    ],
+        "tag":  "BAG",
+        "sizes":  [
+                      "One size"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "bag 2"
+    },
+    {
+        "id":  "bag-3",
+        "name":  "Bag 3",
+        "category":  "Bags",
+        "description":  "Bag product photo set. Confirm dimensions, materials, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/bag-3/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/bag-3/01-full.jpg",
+        "imageLargeWidth":  1024,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/bag-3/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-3/01-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-3/02-thumb.jpg",
+                            "thumbnailWidth":  427,
+                            "full":  "images/products/bag-3/02-full.jpg",
+                            "fullWidth":  683
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-3/03-thumb.jpg",
+                            "thumbnailWidth":  427,
+                            "full":  "images/products/bag-3/03-full.jpg",
+                            "fullWidth":  683
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-3/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-3/04-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-3/05-thumb.jpg",
+                            "thumbnailWidth":  427,
+                            "full":  "images/products/bag-3/05-full.jpg",
+                            "fullWidth":  683
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-3/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-3/06-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-3/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-3/07-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-3/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-3/08-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-3/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-3/09-full.jpg",
+                            "fullWidth":  1024
+                        }
+                    ],
+        "tag":  "BAG",
+        "sizes":  [
+                      "One size"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "bag 3"
+    },
+    {
+        "id":  "bag-4",
+        "name":  "Bag 4",
+        "category":  "Bags",
+        "description":  "Bag product photo set. Confirm dimensions, materials, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/bag-4/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/bag-4/01-full.jpg",
+        "imageLargeWidth":  1024,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/bag-4/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-4/01-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-4/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-4/02-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-4/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-4/03-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-4/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-4/04-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-4/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-4/05-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-4/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-4/06-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-4/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-4/07-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-4/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-4/08-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-4/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-4/09-full.jpg",
+                            "fullWidth":  1024
+                        }
+                    ],
+        "tag":  "BAG",
+        "sizes":  [
+                      "One size"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "bag 4"
+    },
+    {
+        "id":  "bag-5",
+        "name":  "Bag 5",
+        "category":  "Bags",
+        "description":  "Bag product photo set. Confirm dimensions, materials, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/bag-5/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/bag-5/01-full.jpg",
+        "imageLargeWidth":  1024,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/bag-5/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-5/01-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-5/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-5/02-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-5/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-5/03-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-5/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-5/04-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-5/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-5/05-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-5/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-5/06-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-5/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-5/07-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-5/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-5/08-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-5/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-5/09-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-5/10-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-5/10-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-5/11-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-5/11-full.jpg",
+                            "fullWidth":  1024
+                        }
+                    ],
+        "tag":  "BAG",
+        "sizes":  [
+                      "One size"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "bAG 5"
+    },
+    {
+        "id":  "bag-6",
+        "name":  "Bag 6",
+        "category":  "Bags",
+        "description":  "Bag product photo set. Confirm dimensions, materials, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/bag-6/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/bag-6/01-full.jpg",
+        "imageLargeWidth":  1024,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/bag-6/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-6/01-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-6/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-6/02-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-6/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-6/03-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-6/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-6/04-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-6/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-6/05-full.jpg",
+                            "fullWidth":  1024
+                        }
+                    ],
+        "tag":  "BAG",
+        "sizes":  [
+                      "One size"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "bag 6"
+    },
+    {
+        "id":  "bag-7",
+        "name":  "Bag 7",
+        "category":  "Bags",
+        "description":  "Bag product photo set. Confirm dimensions, materials, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/bag-7/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/bag-7/01-full.jpg",
+        "imageLargeWidth":  1024,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/bag-7/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-7/01-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-7/02-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-7/02-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-7/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-7/03-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-7/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-7/04-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-7/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-7/05-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-7/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-7/06-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-7/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-7/07-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-7/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-7/08-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-7/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-7/09-full.jpg",
+                            "fullWidth":  1024
+                        }
+                    ],
+        "tag":  "BAG",
+        "sizes":  [
+                      "One size"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "bag 7"
+    },
+    {
+        "id":  "bag-8",
+        "name":  "Bag 8",
+        "category":  "Bags",
+        "description":  "Bag product photo set. Confirm dimensions, materials, care, price and stock before sale.",
+        "priceCents":  null,
+        "currency":  "EUR",
+        "image":  "images/products/bag-8/01-thumb.jpg",
+        "imageWidth":  640,
+        "imageLarge":  "images/products/bag-8/01-full.jpg",
+        "imageLargeWidth":  1024,
+        "gallery":  [
+                        {
+                            "thumbnail":  "images/products/bag-8/01-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-8/01-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-8/02-thumb.jpg",
+                            "thumbnailWidth":  510,
+                            "full":  "images/products/bag-8/02-full.jpg",
+                            "fullWidth":  816
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-8/03-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-8/03-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-8/04-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-8/04-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-8/05-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-8/05-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-8/06-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-8/06-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-8/07-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-8/07-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-8/08-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-8/08-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-8/09-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-8/09-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-8/10-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-8/10-full.jpg",
+                            "fullWidth":  1024
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-8/11-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-8/11-full.jpg",
+                            "fullWidth":  1588
+                        },
+                        {
+                            "thumbnail":  "images/products/bag-8/12-thumb.jpg",
+                            "thumbnailWidth":  640,
+                            "full":  "images/products/bag-8/12-full.jpg",
+                            "fullWidth":  1588
+                        }
+                    ],
+        "tag":  "BAG",
+        "sizes":  [
+                      "One size"
+                  ],
+        "sizesConfirmed":  false,
+        "sourceFolder":  "bag 8"
+    }
 ]

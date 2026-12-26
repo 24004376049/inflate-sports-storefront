@@ -34,6 +34,18 @@ function escapeHtml(value) {
   })[character]);
 }
 
+function imageSrcset(thumbnail, thumbnailWidth, full, fullWidth) {
+  if (
+    Number.isInteger(thumbnailWidth) &&
+    Number.isInteger(fullWidth) &&
+    thumbnailWidth > 0 &&
+    fullWidth > thumbnailWidth
+  ) {
+    return `${thumbnail} ${thumbnailWidth}w, ${full} ${fullWidth}w`;
+  }
+  return "";
+}
+
 function formatPrice(product) {
   if (!Number.isInteger(product.priceCents) || product.priceCents < 1) return "Price to be confirmed";
   return new Intl.NumberFormat("en-IE", {
@@ -140,7 +152,7 @@ function renderProducts() {
   productGrid.innerHTML = state.products.map((product, index) => `
     <article class="product-card" data-category="${escapeHtml(product.category)}">
       <a class="product-image-wrap" href="${productPageUrl(product)}" aria-label="View ${escapeHtml(product.name)}">
-        <img class="product-image" src="${escapeHtml(product.image)}" alt="Original concept illustration for ${escapeHtml(product.name)}" loading="lazy">
+        <img class="product-image" src="${escapeHtml(product.image)}" srcset="${escapeHtml(imageSrcset(product.image, product.imageWidth, product.imageLarge, product.imageLargeWidth))}" sizes="(max-width: 620px) 46vw, (max-width: 900px) 46vw, 30vw" alt="${escapeHtml(product.name)} product photo" loading="lazy" decoding="async">
         <span class="product-tag">${escapeHtml(product.tag)}</span>
         <span class="product-index">IS / ${String(index + 1).padStart(2, "0")}</span>
       </a>
@@ -149,7 +161,7 @@ function renderProducts() {
         <div class="product-title-row"><h3><a href="${productPageUrl(product)}">${escapeHtml(product.name)}</a></h3></div>
         <p class="product-description">${escapeHtml(product.description)}</p>
         <div class="product-meta"><span>PRICE</span><strong>${escapeHtml(formatPrice(product))}</strong></div>
-        <div class="product-meta product-sizes"><span>SIZE RANGE · SAMPLE</span><strong>${product.sizes.map(escapeHtml).join(" / ")}</strong></div>
+        <div class="product-meta product-sizes"><span>SIZE OPTIONS · PREVIEW</span><strong>${product.sizes.map(escapeHtml).join(" / ")}</strong></div>
         <a class="product-link" href="${productPageUrl(product)}">View product <span aria-hidden="true">↗</span></a>
       </div>
     </article>
@@ -169,21 +181,46 @@ function renderProductDetail() {
   document.title = `${product.name} — INFLATE Sports`;
   const breadcrumb = document.querySelector("#breadcrumb-name");
   if (breadcrumb) breadcrumb.textContent = product.name.toUpperCase();
+  const gallery = product.gallery?.length
+    ? product.gallery
+    : [{ thumbnail: product.image, full: product.imageLarge || product.image }];
+  const firstSrcset = imageSrcset(gallery[0].thumbnail, gallery[0].thumbnailWidth, gallery[0].full, gallery[0].fullWidth);
   root.innerHTML = `
-    <div class="detail-visual"><img src="${escapeHtml(product.image)}" alt="Original concept illustration for ${escapeHtml(product.name)}"><span class="detail-stamp">INFLATE<br>RACE SERIES</span><span class="detail-index">PRODUCT / ${escapeHtml(product.tag)}</span></div>
+    <div class="detail-gallery">
+      <div class="detail-visual"><img id="detail-main-image" src="${escapeHtml(gallery[0].full)}" srcset="${escapeHtml(firstSrcset)}" sizes="(max-width: 620px) 90vw, 48vw" alt="${escapeHtml(product.name)} product photo 1" fetchpriority="high" decoding="async"><span class="detail-stamp">INFLATE<br>SPORTS</span><span class="detail-index">PRODUCT / ${escapeHtml(product.tag)}</span></div>
+      <div class="detail-thumbnails" role="group" aria-label="${escapeHtml(product.name)} photos">
+        ${gallery.map((image, index) => `<button class="detail-thumbnail${index === 0 ? " is-active" : ""}" type="button" data-gallery-thumb="${index}" aria-label="Show photo ${index + 1} of ${gallery.length}" aria-pressed="${index === 0}"><img src="${escapeHtml(image.thumbnail)}" alt="" loading="lazy" decoding="async"></button>`).join("")}
+      </div>
+    </div>
     <div class="detail-copy">
       <div class="eyebrow eyebrow-dark"><span class="red-dot"></span> ${escapeHtml(product.category.toUpperCase())}</div>
       <h1>${escapeHtml(product.name)}</h1>
       <div class="detail-price">${escapeHtml(formatPrice(product))}</div>
       <p class="detail-description">${escapeHtml(product.description)}</p>
-      <div class="preview-notice detail-preview">PREVIEW ITEM <span>This is sample product information, not a confirmed available product.</span></div>
-      <label class="size-label" for="product-size">Select size <span>Sample size range</span></label>
+      <div class="preview-notice detail-preview">CATALOGUE PREVIEW <span>Confirm pricing, size availability, specifications and stock before sale.</span></div>
+      <label class="size-label" for="product-size">Select size <span>Preview options; verify before sale</span></label>
       <select id="product-size" class="size-select">${product.sizes.map((size) => `<option value="${escapeHtml(size)}">${escapeHtml(size)}</option>`).join("")}</select>
       <button class="button button-red detail-add" id="detail-add">Add to bag <span aria-hidden="true">+</span></button>
-      <p class="detail-footnote">Fit details, material specifications, protective features, price and availability must be confirmed before sale.</p>
-      <div class="detail-accordion"><details><summary>Product details <span>+</span></summary><p>${escapeHtml(product.description)}</p></details><details><summary>Fit & sizing <span>+</span></summary><p>Displayed size options are sample values only. A verified size chart and fit notes must be added by the store owner.</p></details><details><summary>Shipping & returns <span>+</span></summary><p>Shipping destinations, delivery estimates and return terms are not yet configured. Check the store policies before ordering when sales open.</p></details></div>
+      <p class="detail-footnote">The bag prepares an enquiry only. No order or payment is submitted.</p>
+      <div class="detail-accordion"><details><summary>Product details <span>+</span></summary><p>${escapeHtml(product.description)}</p></details><details><summary>Fit & sizing <span>+</span></summary><p>Size choices are preview options only. Confirm the real size range and fit notes with the store before ordering.</p></details><details><summary>Shipping & returns <span>+</span></summary><p>Shipping destinations, delivery estimates and return terms are not yet configured. Check the store policies before ordering when sales open.</p></details></div>
     </div>
   `;
+  const mainImage = root.querySelector("#detail-main-image");
+  root.querySelectorAll("[data-gallery-thumb]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const index = Number(button.dataset.galleryThumb);
+      const image = gallery[index];
+      if (!image) return;
+      mainImage.src = image.full;
+      mainImage.srcset = imageSrcset(image.thumbnail, image.thumbnailWidth, image.full, image.fullWidth);
+      mainImage.alt = `${product.name} product photo ${index + 1}`;
+      root.querySelectorAll("[data-gallery-thumb]").forEach((thumbnail) => {
+        const selected = thumbnail === button;
+        thumbnail.classList.toggle("is-active", selected);
+        thumbnail.setAttribute("aria-pressed", String(selected));
+      });
+    });
+  });
   document.querySelector("#detail-add").addEventListener("click", () => {
     addToCart(product, document.querySelector("#product-size").value);
     setDrawer(true);
@@ -208,7 +245,7 @@ function renderCart() {
 
   list.innerHTML = items.map(({ product, size, quantity }) => `
     <div class="cart-row">
-      <img src="${escapeHtml(product.image)}" alt="">
+      <img src="${escapeHtml(product.image)}" alt="" loading="lazy" decoding="async">
       <div class="cart-row-info"><h3>${escapeHtml(product.name)}</h3><p>Size ${escapeHtml(size)} · ${escapeHtml(formatPrice(product))}</p>
         <div class="quantity-control"><button data-quantity="${escapeHtml(product.id)}" data-size="${escapeHtml(size)}" data-change="-1" aria-label="Remove one">−</button><span>${quantity}</span><button data-quantity="${escapeHtml(product.id)}" data-size="${escapeHtml(size)}" data-change="1" aria-label="Add one">+</button></div>
       </div>

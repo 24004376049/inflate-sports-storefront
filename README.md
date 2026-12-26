@@ -1,17 +1,17 @@
 # INFLATE SPORTS — GitHub Pages storefront
 
-A static, responsive motorcycle apparel storefront for INFLATE SPORTS. It includes a motorsports-inspired homepage, category browsing, six individual suit/jacket/pants product pages, an About Us page, Contact, FAQ, and a size-aware local shopping bag.
+A static, responsive storefront for INFLATE SPORTS with 32 individual product pages, photo galleries, category filters, About Us, Contact, FAQ, and a local shopping bag.
 
-**This project is static HTML, CSS, JavaScript and JSON.** GitHub Pages serves it directly; the deployed site does not run Node.js, a backend, a database, SMTP, Stripe, or a paid web server. The only Node.js reference is the optional repository-file checker and GitHub Actions' build runner.
+**This project is static HTML, CSS, JavaScript and JSON.** GitHub Pages serves it directly; the deployed site does not run Node.js, a backend, a database, SMTP, Stripe, or a paid web server. There is no startup file. The GitHub Actions workflow uses Node.js 20 only for static checks before deployment.
 
-The homepage jacket gallery uses the owner-supplied INFLATE Sports front, rear and profile photographs. The catalog illustrations and included product copy and sizing remain collection concepts, not verified products or photographic catalog assets. Prices are intentionally unset (`null`) because real prices and inventory were not provided. The cart and demo order-enquiry flow work in the browser, but they do not place orders or collect payment.
+The homepage keeps the supplied INFLATE Sports jacket gallery. The 32 product groups use all 277 supplied still photos from the Jackets, Suits and Bags folders; short videos, the standalone `Size.jpeg` guide and unrelated PDF were not published. Images contained inside selected product folders remain in those product galleries. Photos were resized and recompressed as uncropped JPEGs on a light display surface. Prices are intentionally unset (`null`), and the displayed size options are explicitly unconfirmed. The cart and demo order-enquiry flow work in the browser, but they do not place orders or collect payment.
 
 ## What works in this static version
 
 - Responsive black, white and red INFLATE SPORTS branding with mobile navigation and reduced-motion support.
 - Homepage product-photography gallery featuring the supplied jacket front, rear and profile references.
-- Product category browsing and individual detail pages for racing suits, leather jackets and leather pants.
-- Editable product names, descriptions, size options and EUR prices in `public/data/products.json`.
+- Product category browsing and a gallery page for each of 3 racing suits, 4 motorcycle jackets, 17 casual jackets and 8 bags.
+- Editable product names, descriptions, size options and EUR prices in `public/data/products.json`. Prices remain blank and sizes unconfirmed until the owner supplies real store details.
 - Shopping bag with size-specific quantities stored in the visitor's browser using `localStorage`.
 - Demo checkout that creates an order-enquiry draft on the visitor's device. It can open an email draft if a store email is configured, or the customer can copy the enquiry. **Nothing is sent to the website and no payment is taken.**
 - Contact form that prepares an email draft on the customer's device. Without a configured contact email, it copies the message locally for the customer to send themselves.
@@ -19,11 +19,13 @@ The homepage jacket gallery uses the owner-supplied INFLATE Sports front, rear a
 
 ## Publish with GitHub Pages
 
-1. Create a GitHub repository for the storefront. Upload/push the project files, including `.github/workflows/pages.yml` and the `public/` folder. This workspace isn't itself a Git repository, so no remote or GitHub Pages setting has been changed for you.
-2. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
-3. Ensure the default branch is named `main`, or edit the `branches: [main]` line in `.github/workflows/pages.yml` to match your branch.
-4. The workflow checks the static files and deploys the contents of `public/` after a push to `main`. You can also start it from the repository's **Actions** tab with **Run workflow**.
-5. Once the workflow succeeds, the Pages settings and deployment run show the public URL. GitHub Pages serves the site directly; no Node installation, app server or paid hosting is needed.
+The GitHub repository and Pages workflow are already configured. The workflow at `.github/workflows/pages.yml` runs the static tests with Node.js 20 and deploys `public/` whenever changes are pushed to `main`.
+
+Current project URL: `http://inflatesports.me/inflate-sports-storefront/`. GitHub currently reports HTTPS as not enforced; see the domain steps below.
+
+1. Push changes to the repository's `main` branch.
+2. Open **Actions** and wait for **Deploy INFLATE Sports to GitHub Pages** to succeed.
+3. Use the deployment URL shown in the successful workflow run. GitHub Pages serves the site directly; there is no runtime server or paid hosting requirement.
 
 To preview the site locally, serve `public/` over HTTP so the browser can load the JSON catalog:
 
@@ -33,7 +35,7 @@ py -m http.server 8000 --directory public
 
 Then open `http://localhost:8000`. On macOS/Linux, use `python3 -m http.server 8000 --directory public`. This is only a local static-file preview server, not part of the deployed app.
 
-The local static checks can be run with Node.js 18+ using:
+The local static checks require Node.js 20, matching the GitHub Actions workflow:
 
 ```sh
 node --test tests/site.test.js
@@ -41,27 +43,15 @@ node --test tests/site.test.js
 
 Node is only a development/test tool here; it is not part of the deployed storefront.
 
-## Connect `inflatesports.me` through Namecheap
+## Custom domain and HTTPS
 
-First publish the Pages site. GitHub recommends verifying ownership of the domain in account settings, then adding the custom domain in repository settings **before** changing DNS.
+The custom domain is connected to the account-level GitHub Pages site, which serves this project under `/inflate-sports-storefront/`. Do not enter `inflatesports.me` as the custom domain for this project repository: the apex domain is owned by the account-level Pages repository `24004376049.github.io`.
 
-1. (Recommended) In your GitHub account **Settings → Pages → Add a domain**, request verification for `inflatesports.me`. GitHub will show a unique TXT record name and value for your account. Add exactly that TXT record in Namecheap Advanced DNS, wait for it to appear, then finish verification in GitHub. Do not guess or reuse another account's TXT value.
-2. In the repository **Settings → Pages → Custom domain**, enter `inflatesports.me`, and save. This workflow deploys a custom artifact; the domain is configured in the GitHub setting.
-3. In Namecheap, open **Domain List → Manage → Advanced DNS**. Keep the existing nameservers unless you intentionally change DNS providers. Create these four `A` records for the apex:
+Namecheap's DNS already points `inflatesports.me` to GitHub Pages. No DNS edits are needed for this project-path deployment. HTTPS is not yet enforced because GitHub's certificate must be ready for the domain first:
 
-   | Type | Host | Value | TTL |
-   |---|---|---|---|
-   | A | `@` | `185.199.108.153` | Automatic |
-   | A | `@` | `185.199.109.153` | Automatic |
-   | A | `@` | `185.199.110.153` | Automatic |
-   | A | `@` | `185.199.111.153` | Automatic |
-
-4. Recommended IPv6 records (optional): add four `AAAA` records with Host `@` pointing to `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, and `2606:50c0:8003::153`.
-5. To support `www.inflatesports.me`, add a `CNAME` record with Host `www` and Value `<YOUR-GITHUB-USERNAME>.github.io` (or your GitHub organization’s Pages host). Use the GitHub Pages default hostname shown for your account, without a repository path.
-6. Remove conflicting existing records for `@` or `www` only if they point elsewhere. Keep MX/TXT records used by domain email. Do not add a wildcard record.
-7. Wait for DNS propagation (it can take up to 24 hours). Confirm the domain is active in **Settings → Pages**, then enable **Enforce HTTPS** when GitHub offers it.
-
-These are GitHub Pages' published DNS targets; Namecheap is only the DNS editor in this setup, not the web host. If DNS is managed somewhere other than Namecheap's Advanced DNS, make the equivalent record changes at the active DNS provider.
+1. Open **Settings → Pages** in `24004376049.github.io`.
+2. Wait until GitHub reports that the certificate for `inflatesports.me` is ready.
+3. Enable **Enforce HTTPS** on that Pages settings page. Do not force it while the certificate is invalid or still provisioning.
 
 Official reference: [Managing a custom domain for GitHub Pages](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
 
@@ -71,11 +61,9 @@ Official reference: [Managing a custom domain for GitHub Pages](https://docs.git
 
 Edit `public/data/products.json`:
 
-- Replace all sample product names/descriptions/sizes and `images/*.svg` concept art with your confirmed products, actual size chart and own product photography.
-- Change `priceCents` from `null` to the real EUR amount in cents (for example `4590` is €45.90) only after setting your price.
-- Keep all price, sizing, material and protection claims accurate. The current item copy and six-size ranges are marked sample data; do not present them as verified specs or stock.
-
-The SVGs are original illustrations made for this starter, not commercial product photography. Replace them with images you own or have permission to use before launch.
+- Update product names and descriptions, set real EUR prices in cents (for example `4590` is €45.90), and replace the unconfirmed `sizes` only with sizes actually available.
+- Each `gallery` references the resized photographs under `public/images/products/`; preserve both the thumbnail and full-size paths when editing a product.
+- Keep price, sizing, material and protection claims accurate. The current prices are unset and the displayed sizes are not confirmed inventory.
 
 ### Contact email and social profiles
 
@@ -104,7 +92,7 @@ Also decide real prices, stock handling, shipping destinations/rates, tax treatm
 ```text
 .github/workflows/pages.yml      GitHub Actions deployment
 public/index.html                Home and product collection
-public/product-*.html            Individual product pages
+public/product-*.html            32 product pages and redirects from retired sample URLs
 public/about.html                About Us
 public/contact.html              Device-side contact email draft
 public/faq.html                  Customer FAQ
@@ -112,6 +100,6 @@ public/app.js                    Cart, filters, product data, enquiry draft
 public/styles.css                Responsive theme and layout
 public/data/products.json        Editable static product catalog
 public/data/store-config.json    Contact email and official social URLs
-public/images/                   SVG catalog concepts and supplied jacket photographs
+public/images/                   Supplied logo/jacket photographs and optimized product galleries
 tests/site.test.js               Dependency-free static-site checks
 ```
