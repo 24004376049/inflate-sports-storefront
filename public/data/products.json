@@ -1,0 +1,74 @@
+[
+  {
+    "id": "apex-one-piece-suit",
+    "name": "Apex One-Piece Racing Suit",
+    "category": "Racing suits",
+    "description": "A race-focused one-piece silhouette. Replace this sample copy with verified construction, protection and care details.",
+    "priceCents": null,
+    "currency": "EUR",
+    "image": "images/apex-suit.svg",
+    "tag": "RACE SUIT",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "isSampleData": true
+  },
+  {
+    "id": "grid-two-piece-suit",
+    "name": "Grid Two-Piece Suit",
+    "category": "Racing suits",
+    "description": "A two-piece track-inspired set. Confirm materials, compatibility and fit before publishing.",
+    "priceCents": null,
+    "currency": "EUR",
+    "image": "images/grid-suit.svg",
+    "tag": "RACE SUIT",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "isSampleData": true
+  },
+  {
+    "id": "apex-leather-jacket",
+    "name": "Apex Leather Jacket",
+    "category": "Motorcycle jackets",
+    "description": "A streamlined racing jacket concept. Add only confirmed materials, features and protection information.",
+    "priceCents": null,
+    "currency": "EUR",
+    "image": "images/apex-jacket.svg",
+    "tag": "LEATHER JACKET",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "isSampleData": true
+  },
+  {
+    "id": "vent-leather-jacket",
+    "name": "Vent Leather Jacket",
+    "category": "Motorcycle jackets",
+    "description": "A perforated-jacket concept for the collection. Confirm venting, lining and protection details.",
+    "priceCents": null,
+    "currency": "EUR",
+    "image": "images/vent-jacket.svg",
+    "tag": "LEATHER JACKET",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "isSampleData": true
+  },
+  {
+    "id": "grid-leather-pants",
+    "name": "Grid Leather Pants",
+    "category": "Leather pants",
+    "description": "A matching track-pants concept. Confirm sizing, jacket connection and material information.",
+    "priceCents": null,
+    "currency": "EUR",
+    "image": "images/grid-pants.svg",
+    "tag": "LEATHER PANTS",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "isSampleData": true
+  },
+  {
+    "id": "apex-leather-pants",
+    "name": "Apex Leather Pants",
+    "category": "Leather pants",
+    "description": "A tapered racing-pants concept. Add verified protection, care and sizing information before sale.",
+    "priceCents": null,
+    "currency": "EUR",
+    "image": "images/apex-pants.svg",
+    "tag": "LEATHER PANTS",
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "isSampleData": true
+  }
+]
